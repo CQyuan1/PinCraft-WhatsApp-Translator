@@ -1,0 +1,23 @@
+# Generated local state; never publish
+/local-token.txt
+/extension/local-config.js
+/provider-settings.*
+/cache/
+/downloads/
+/models/
+/python/
+/.venv/
+/uv-data/
+/tools/
+/temp/
+/uv.zip
+/service.pid
+**/__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+*.argosmodel
+*.part
+/test-*-profile/
+/backup-*/

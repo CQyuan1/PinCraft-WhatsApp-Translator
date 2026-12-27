@@ -1,0 +1,6 @@
+ctranslate2==4.9.4
+sentencepiece==0.2.3
+lingua-language-detector==2.1.1
+phonenumbers==9.0.46
+sacremoses==0.2.0
+subword-nmt==0.3.8
