@@ -112,7 +112,7 @@ struct WhatsAppView: UIViewRepresentable {
         if context.coordinator.lastRevision != engines.revision {
             context.coordinator.lastRevision = engines.revision
             let title = engines.current.title
-            uiView.callAsyncJavaScript("globalThis.__pcEngineChanged?.(title)", arguments:["title":title], in:nil, contentWorld:world, completionHandler:nil)
+            uiView.callAsyncJavaScript("globalThis.__pcEngineChanged?.(title)", arguments:["title":title], in:nil, in:world, completionHandler:nil)
         }
     }
     static func dismantleUIView(_ uiView: WKWebView, coordinator: Bridge) {
